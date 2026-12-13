@@ -53,6 +53,8 @@ Judge whether the known facts support a role recommendation without guessing. Fi
 
 All five present → go to Step 2. One or two missing → Step 1. Three or more missing → Step 1, asking only the most decisive questions.
 
+⛔ **Hard gate on dimension 3.** A role recommendation without knowing the nature of the block is not allowed, unless the member has explicitly declined questioning. A vivid story about a situation is not the same as knowing the block: "they drag their feet and I take the work back" describes behaviour, not whether the cause is a missing method, a fear, a structural limit, or disagreement. If dimension 3 is the only gap, ask at most two questions about it and nothing else.
+
 ### Step 1 — Ask (never skip to the answer)
 
 - At most **3 questions per round**, at most **4 rounds**. Prioritise the dimensions that separate roles: position and nature of the block, then situation and goal.
