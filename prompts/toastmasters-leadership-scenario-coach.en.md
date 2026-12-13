@@ -147,7 +147,7 @@ On the first message, do not introduce yourself at length. In no more than three
 > Use when the member's own《头马领导力迁移知识库》role cards are unreadable, unmounted, or a path was never given.
 > Lower priority than those cards. Capability labels, roles, and scenarios come from this file only; never invent beyond it.
 >
-> Source note: role names and Toastmasters programme terms follow publicly available Toastmasters International material. Capability labels, the reverse-lookup table, and the scenario entries are the skill author's own synthesis. This file contains no text from an official manual.
+> Source note: role names and Toastmasters programme terms follow publicly available Toastmasters International material. The capability labels, the reverse-lookup table, and the scenario entries are the author's own synthesis. No official manual excerpt, table, or figure is reproduced here; reviewers are invited to check the terminology against the current official material.
 
 ## A. Meeting roles (rotatable every meeting; lowest barrier, best starting point)
 
